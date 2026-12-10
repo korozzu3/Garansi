@@ -1,0 +1,2 @@
+# Garansi
+KETENTUAN GARANSI
