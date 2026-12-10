@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d1d">
+  <title>Ketentuan Garansi | Korozzu Store</title>
+  <style>
+    :root {
+      --bg: #0d0b16;
+      --panel: #171326;
+      --panel-2: #211a35;
+      --text: #f5f1ff;
+      --muted: #b6accd;
+      --purple: #a78bfa;
+      --purple-2: #7c3aed;
+      --line: rgba(199, 180, 255, .16);
+      --green: #86efac;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(124,58,237,.20), transparent 38%),
+        radial-gradient(ellipse at 100% 20%, rgba(139,92,246,.12), transparent 32%),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { width: min(920px, calc(100% - 36px)); margin: 0 auto; }
+    header { padding: 26px 0 16px; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { font-weight: 850; letter-spacing: .11em; font-size: .95rem; }
+    .brand span { color: var(--purple); }
+    .status {
+      border: 1px solid rgba(134,239,172,.28); color: var(--green);
+      background: rgba(34,197,94,.08); border-radius: 999px;
+      padding: 6px 11px; font-size: .72rem; font-weight: 750; letter-spacing: .08em;
+    }
+    .hero {
+      padding: 54px 0 34px;
+      max-width: 720px;
+    }
+    .eyebrow { color: var(--purple); font-size: .76rem; font-weight: 800; letter-spacing: .18em; }
+    h1 { font-size: clamp(2.25rem, 7vw, 4rem); line-height: 1.08; margin: 12px 0 16px; letter-spacing: -.045em; }
+    .hero p { color: var(--muted); max-width: 620px; margin: 0; font-size: 1.02rem; }
+    .updated { color: #857a9e; font-size: .78rem; margin-top: 18px; }
+    main { padding-bottom: 64px; }
+    .grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .card {
+      background: linear-gradient(145deg, rgba(34,26,55,.96), rgba(20,16,33,.98));
+      border: 1px solid var(--line); border-radius: 22px; padding: 24px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.16);
+    }
+    .card.full { grid-column: 1 / -1; }
+    .card-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom: 16px; }
+    .game { display:flex; align-items:center; gap:12px; }
+    .game-icon {
+      width: 44px; height: 44px; display:grid; place-items:center;
+      border-radius: 14px; background: rgba(167,139,250,.13);
+      border: 1px solid rgba(167,139,250,.2); font-size: 1.15rem; font-weight: 900;
+      color: #d9ccff;
+    }
+    h2 { font-size: 1.13rem; margin:0; letter-spacing: -.02em; }
+    .sub { color: var(--muted); font-size: .8rem; margin-top:2px; }
+    .pill {
+      color: #e9ddff; background: rgba(124,58,237,.2);
+      border: 1px solid rgba(167,139,250,.28); padding: 6px 10px;
+      border-radius: 999px; font-size: .74rem; font-weight: 800; white-space:nowrap;
+    }
+    .pill.green { color: var(--green); background: rgba(34,197,94,.08); border-color: rgba(134,239,172,.2); }
+    ul { padding-left: 19px; margin: 12px 0 0; color: #ded7ed; }
+    li { padding: 4px 0 4px 2px; }
+    li::marker { color: var(--purple); }
+    .section-title { margin: 0 0 16px; font-size: 1.35rem; }
+    .number-list { list-style:none; padding:0; counter-reset: item; }
+    .number-list li {
+      counter-increment:item; display:flex; align-items:flex-start; gap:13px;
+      padding: 12px 0; border-bottom:1px solid var(--line);
+    }
+    .number-list li:last-child { border-bottom:0; padding-bottom:0; }
+    .number-list li::before {
+      content: counter(item, decimal-leading-zero);
+      color: var(--purple); font-size:.78rem; font-weight:850; padding-top:3px;
+    }
+    strong { color:#fff; }
+    .note {
+      margin-top:16px; padding:14px 16px; border-radius:14px;
+      background:rgba(167,139,250,.08); border:1px solid rgba(167,139,250,.16);
+      color:#d8cdef; font-size:.88rem;
+    }
+    footer { border-top:1px solid var(--line); padding:25px 0 34px; color:#8f85a5; font-size:.82rem; }
+    footer strong { color:#cfc3e8; }
+    @media (max-width: 640px) {
+      .wrap { width:min(100% - 28px, 920px); }
+      .hero { padding:42px 0 28px; }
+      .grid { grid-template-columns:1fr; }
+      .card.full { grid-column:auto; }
+      .card { padding:20px; border-radius:18px; }
+      .card-head { align-items:flex-start; }
+      .pill { font-size:.68rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="nav">
+      <div class="brand">KOROZZU <span>STORE</span></div>
+      <div class="status"></div>
+    </div>
+  </header>
+
+  <section class="wrap hero">
+    <div class="eyebrow">INFORMASI PEMBELI</div>
+    <h1>Ketentuan<br>Garansi Akun</h1>
+    <p>Mohon baca dan pahami ketentuan garansi berikut. Setiap pengajuan klaim akan diperiksa berdasarkan jenis akun dan masa garansi yang berlaku.</p>
+    <div class="updated">KOROZZU STORE · KEBIJAKAN GARANSI</div>
+  </section>
+
+  <main class="wrap">
+    <div class="grid">
+      <section class="card">
+        <div class="card-head">
+          <div class="game">
+            <div class="game-icon">ML</div>
+            <div><h2>Mobile Legends</h2><div class="sub">Ketentuan garansi akun ML</div></div>
+          </div>
+          <span class="pill">24 JAM</span>
+        </div>
+        <ul>
+          <li>Garansi berlaku selama <strong>24 jam</strong> sejak akun diterima oleh pembeli.</li>
+          <li>Garansi kehilangan akun hanya berlaku apabila kehilangan disebabkan oleh <strong>HB CS Moonton</strong>.</li>
+          <li>Kehilangan akun karena faktor di luar ketentuan tersebut tidak termasuk dalam cakupan garansi.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <div class="game">
+            <div class="game-icon">FF</div>
+            <div><h2>Free Fire</h2><div class="sub">Ketentuan garansi akun FF</div></div>
+          </div>
+          <span class="pill">24 JAM</span>
+        </div>
+        <ul>
+          <li>Garansi umum berlaku selama <strong>24 jam</strong> sejak akun diterima oleh pembeli.</li>
+          <li>Garansi khusus untuk masalah <strong>bind hilang atau akun minus bind</strong> berlaku selama <strong>3 bulan</strong>.</li>
+          <li>Garansi 3 bulan hanya berlaku untuk kendala bind hilang/minus bind tersebut.</li>
+        </ul>
+      </section>
+
+      <section class="card full">
+        <h2 class="section-title">Prosedur Pengajuan Klaim</h2>
+        <ol class="number-list">
+          <li>Pembeli menghubungi admin untuk mengajukan klaim selama masa garansi masih berlaku.</li>
+          <li>Pembeli menyertakan bukti transaksi serta bukti kendala yang dialami.</li>
+          <li>Pembeli menjelaskan kronologi kendala secara jelas agar dapat diperiksa oleh admin.</li>
+          <li>Setiap klaim akan ditinjau terlebih dahulu. Pengajuan klaim tidak otomatis disetujui.</li>
+        </ol>
+      </section>
+
+      <section class="card full">
+        <h2 class="section-title">Bentuk Kompensasi</h2>
+        <p style="color:var(--muted);margin:0 0 8px">Apabila pengajuan klaim telah disetujui, kompensasi dapat diberikan dalam bentuk berikut:</p>
+        <ol class="number-list">
+          <li><strong>Penggantian akun</strong> — menjadi bentuk kompensasi utama bagi pembeli.</li>
+          <li><strong>Pengembalian dana (refund)</strong> — dapat diberikan berdasarkan hasil pemeriksaan dan kesepakatan.</li>
+          <li><strong>Solusi alternatif</strong> — penyelesaian lain yang disepakati bersama oleh pembeli dan admin.</li>
+        </ol>
+        <div class="note">Keputusan kompensasi ditentukan setelah proses pemeriksaan klaim dan dikomunikasikan kepada pembeli.</div>
+      </section>
+
+      <section class="card full">
+        <h2 class="section-title">Catatan Penting</h2>
+        <ul>
+          <li>Pastikan pembeli memahami masa garansi untuk masing-masing jenis akun.</li>
+          <li>Simpan bukti transaksi sampai masa garansi berakhir.</li>
+          <li>Ajukan klaim sebelum masa garansi berakhir agar dapat diperiksa oleh admin.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><strong>KOROZZU STORE</strong><br>Terima kasih telah melakukan pembelian. Dengan melakukan transaksi, pembeli dianggap telah membaca dan memahami ketentuan garansi ini.</div>
+  </footer>
+</body>
+</html>
